@@ -94,3 +94,11 @@ Full bibliographic information will be provided upon publication.
 For questions or further information, please contact:
 
 **Email:** dianazhao0105@gmail.com
+
+## 7. License
+
+The code and pretrained model are licensed under the
+[CC BY-NC 4.0 License](LICENSE).
+
+Commercial use requires prior written permission from
+the copyright holder(s).
